@@ -7,6 +7,9 @@ Matrix with sample row and feature column. One of the feature represent blast% o
 ## Output
 Output corrected values with the covariate regressed out
 
+## Installation
+https://github.com/gatechatl/DRPPM/wiki/Installation
+
 ## DRPPM Parameters
 ```
 drppm -GenerateScriptForPartiallingOut [inputFile] [covariate index] [outputScriptFile] [outputFile]
