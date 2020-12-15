@@ -23,4 +23,4 @@ drppm -GenerateScriptForPartiallingOut matrix.txt 1 tumor_purity_correction_scri
 R --vanilla < tumor_purity_correction_script.r
 ```
 
-
+[TumorPurityCorrection Example Folder](https://github.com/gatechatl/DRPPM_Example_Input_Output/tree/master/TumorPurityCorrection_Example)
