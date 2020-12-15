@@ -14,6 +14,8 @@ InputFile: the matrix
 Covariate Index: column numbering starts at 0. Select the column index with the blastr or purity% or any feature that needs to be regressed out.
 outputScriptFile: R script
 outputFile: generate the output matrix file
+```
+
 ## Example
 ```
 # Generates the script for the
