@@ -1,4 +1,5 @@
 WRAP: wrapper for RANseq analysis
+v0.21.1.23
 
 The pipeline performs the initial automated processing of RNA sequencing data. 
 
