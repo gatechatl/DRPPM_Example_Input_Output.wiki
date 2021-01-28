@@ -14,7 +14,7 @@ https://github.com/gatechatl/DRPPM/wiki/Installation
 ```
 drppm -GTFSummaryStatistics [inputGTFFile]
 
-inputGTFFile: the gtf file that's downloadable example: ftp://ftp.ensembl.org/pub/release-102/gtf/homo_sapiens
+inputGTFFile: gtf file example can be downloaded from: ftp://ftp.ensembl.org/pub/release-102/gtf/homo_sapiens
 ```
 
 ## Example
